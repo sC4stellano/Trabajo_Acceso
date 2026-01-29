@@ -1,5 +1,8 @@
 USE tienda;
 
+// Get all de products
+SELECT * FROM products_all WHERE bucket = 'all';
+
 // Obtener un producto por su ID
 SELECT * FROM products_by_id
 WHERE id = aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1;
@@ -16,8 +19,12 @@ WHERE category = 'electronica';
 SELECT * FROM orders_by_id
 WHERE order_id = dddddddd-dddd-dddd-dddd-dddddddddd01;
 
+
 // Listar todos los pedidos de un cliente y tambien lista pedidos de un cliente ordenados por fecha más reciente 
 SELECT * FROM orders_by_customer
+WHERE customer_id = 11111111-1111-1111-1111-111111111111;
+
+SELECT * FROM orders_by_customer_date
 WHERE customer_id = 11111111-1111-1111-1111-111111111111;
 
 
